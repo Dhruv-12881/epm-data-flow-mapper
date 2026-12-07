@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: approval-security-reopen
+expected_outcome: |
+  Data flow map that treats approval, locking, reopening and actuals refresh as stages, with write access per stage.

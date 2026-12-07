@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: province-topdown-allocation
+expected_outcome: |
+  A complete data flow map (summary, Mermaid flowchart, stage ledger, grain matrix, grouped gap questions, assumptions) that catches the scenario-specific traps.
